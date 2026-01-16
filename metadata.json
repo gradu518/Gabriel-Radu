@@ -1,0 +1,5 @@
+{
+  "name": "RVU Pro Tracker",
+  "description": "A productivity tracking application for medical professionals to calculate Relative Value Units (RVUs), monitor daily trends, and project potential bonuses.",
+  "requestFramePermissions": []
+}
